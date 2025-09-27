@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+python-dotenv
+agents   # agar custom Agents SDK use kar rahe ho
